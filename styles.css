@@ -292,6 +292,7 @@ body {
   width: 100%;
   max-width: 720px;
   background-color: var(--sage-frame);
+  border-radius: 2px;
   padding: clamp(18px, 2vw, 26px) clamp(84px, 12vw, 175px) clamp(18px, 2vw, 26px) clamp(18px, 2vw, 26px);
 }
 
@@ -301,6 +302,7 @@ body {
   aspect-ratio: 4 / 5;
   max-height: min(68svh, 660px);
   overflow: hidden;
+  border-radius: 2px;
   background-color: #9ba492;
 }
 
