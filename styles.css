@@ -97,6 +97,7 @@ body {
   font-size: 0.96em;
   font-weight: 400;
   letter-spacing: 0;
+  margin-left: -1px;
 }
 
 .brand-mark:hover {
