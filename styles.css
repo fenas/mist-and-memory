@@ -17,7 +17,8 @@
   --error: #8c4a3c;
 
   --font-display: 'Optima', 'Marcellus', Georgia, serif;
-  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-headline: 'Quicksand', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Afacad', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
   --gutter: clamp(28px, 5vw, 72px);
 }
@@ -91,7 +92,7 @@ body {
 
 .header-tagline {
   font-family: var(--font-sans);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.16em;
   color: #1c1e1a;
@@ -117,7 +118,7 @@ body {
 .eyebrow {
   margin: 0 0 22px;
   font-family: var(--font-sans);
-  font-size: 11.5px;
+  font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -126,10 +127,10 @@ body {
 
 .headline {
   margin: 0;
-  font-family: var(--font-sans);
-  font-size: clamp(46px, 5.4vw, 76px);
-  line-height: 1.08;
-  letter-spacing: -0.025em;
+  font-family: var(--font-headline);
+  font-size: clamp(46px, 5.3vw, 75px);
+  line-height: 1.09;
+  letter-spacing: -0.02em;
   font-weight: 400;
 }
 
@@ -147,10 +148,10 @@ body {
 
 .lead {
   margin: 30px 0 0;
-  max-width: 400px;
+  max-width: 420px;
   font-family: var(--font-sans);
-  font-size: clamp(15.5px, 1.15vw, 17px);
-  line-height: 1.68;
+  font-size: clamp(17px, 1.3vw, 19px);
+  line-height: 1.62;
   font-weight: 400;
   color: var(--ink-soft);
 }
@@ -177,7 +178,7 @@ body {
   background-color: var(--surface);
   color: var(--ink);
   font-family: var(--font-sans);
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 400;
   outline: none;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
@@ -208,7 +209,7 @@ body {
   background-color: transparent;
   color: var(--ink);
   font-family: var(--font-sans);
-  font-size: 14.5px;
+  font-size: 15.5px;
   font-weight: 500;
   letter-spacing: 0.01em;
   white-space: nowrap;
@@ -251,7 +252,7 @@ body {
 
 .form-note {
   margin: 14px 0 0;
-  font-size: 12.5px;
+  font-size: 13.5px;
   line-height: 1.5;
   color: var(--ink-muted);
   transition: color 0.2s ease;
@@ -295,7 +296,7 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center 12%;
   transform: scale(1.015);
   transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -321,7 +322,7 @@ body {
 .footer-domain {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 400;
   color: var(--ink-soft);
   text-decoration: none;
@@ -417,13 +418,14 @@ body {
 
   .eyebrow {
     margin: 0 0 22px;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 600;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.18em;
     color: var(--ink);
   }
 
   .headline {
+    font-family: var(--font-headline);
     font-size: clamp(40px, 11.4vw, 56px);
     line-height: 1.09;
     letter-spacing: -0.02em;
@@ -441,9 +443,9 @@ body {
 
   .lead {
     margin: 26px 0 0;
-    max-width: 340px;
-    font-size: 15px;
-    line-height: 1.72;
+    max-width: 360px;
+    font-size: 17px;
+    line-height: 1.62;
     font-weight: 400;
     color: var(--ink-mobile-soft);
   }
@@ -536,7 +538,7 @@ body {
     display: block;
     margin: 16px 0 0;
     font-family: var(--font-sans);
-    font-size: 10.5px;
+    font-size: 11.5px;
     font-weight: 400;
     letter-spacing: 0.2em;
     text-transform: uppercase;
