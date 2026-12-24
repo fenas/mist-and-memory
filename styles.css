@@ -462,7 +462,7 @@ body {
   .lead {
     margin: 26px 0 0;
     max-width: 360px;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.62;
     font-weight: 400;
     color: var(--ink-mobile-soft);
